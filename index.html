@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mental Hangover — Scoopex (1990)</title>
 <style>
-:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#08090d;color:#d4d8e6}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}.wrap{width:min(100%,1000px);padding:16px;text-align:center}.head{display:flex;align-items:baseline;justify-content:space-between;margin:0 auto 10px;width:min(100%,880px);gap:10px}h1{font-size:clamp(16px,2.4vw,25px);letter-spacing:.08em;margin:0;font-weight:650}small{color:#8e94a9;font-size:12px}.stage{position:relative;width:min(100%,880px);aspect-ratio:352/286;margin:auto;background:#000;line-height:0}canvas{width:100%;height:auto;display:block;image-rendering:pixelated;image-rendering:crisp-edges}.overlay{position:absolute;inset:0;display:grid;place-content:center;background:#0009;line-height:1.5}.overlay[hidden]{display:none}button{border:1px solid #525b77;background:#191e2c;color:#e5e9f4;padding:10px 16px;border-radius:4px;cursor:pointer;font:inherit}button:hover{background:#29344f}button:disabled{opacity:.4;cursor:default}#start{font-size:18px;letter-spacing:.04em;background:#d6dbea;color:#141827;border:none;padding:13px 28px}.controls{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:14px auto 6px}.status{font:12px ui-monospace,monospace;color:#9a9fb1;min-width:120px}.foot{font-size:12px;color:#8e94a9;line-height:1.5;margin:6px auto}.stage:fullscreen{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#000}
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#08090d;color:#d4d8e6}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}.wrap{width:min(100%,1000px);padding:16px;text-align:center}.head{display:flex;align-items:baseline;justify-content:space-between;margin:0 auto 10px;width:min(100%,880px);gap:10px}h1{font-size:clamp(16px,2.4vw,25px);letter-spacing:.08em;margin:0;font-weight:650}small{color:#8e94a9;font-size:12px}.stage{position:relative;width:min(100%,880px);aspect-ratio:352/286;margin:auto;background:#000;line-height:0}canvas{width:100%;height:auto;display:block;image-rendering:pixelated;image-rendering:crisp-edges}.overlay{position:absolute;inset:0;z-index:10;display:grid;place-items:center;background:#000;line-height:1.5}#message{position:absolute;top:calc(50% + 28px);left:0;right:0;text-align:center;pointer-events:none}.overlay[hidden]{display:none}button{border:1px solid #525b77;background:#191e2c;color:#e5e9f4;padding:10px 16px;border-radius:4px;cursor:pointer;font:inherit}button:hover{background:#29344f}button:disabled{opacity:.4;cursor:default}#start{font-size:18px;letter-spacing:.04em;background:#d6dbea;color:#141827;border:none;padding:13px 28px}.controls{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:14px auto 6px}.status{font:12px ui-monospace,monospace;color:#9a9fb1;min-width:120px}.foot{font-size:12px;color:#8e94a9;line-height:1.5;margin:6px auto}.stage:fullscreen{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#000}
 #stage > #screen,#stage > #lola{position:absolute;inset:0;width:100%;height:100%;margin:auto}
 #lola{display:none;image-rendering:auto}.stage.lola #screen{display:none}.stage.lola #lola{display:block}
 #stage:fullscreen{aspect-ratio:auto;width:100%;height:100%}
-#stage:fullscreen > #screen,#stage:fullscreen > #lola{width:min(100vw,123.076923077vh);height:min(100vh,81.250000000vw)} #crt{width:190px}.status{flex-basis:100%;text-align:center}@media(max-width:600px){.controls{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.controls button{grid-column:span 2;padding:10px 4px;font-size:13px}#crt,#full{grid-column:span 3;width:100%}#status{grid-column:1/-1}} </style></head><body><main class="wrap"><div class="head"><h1>MENTAL HANGOVER</h1><small>Scoopex · Amiga · 1990</small></div><div id="stage" class="stage"><canvas id="screen" width="352" height="286" aria-label="Mental Hangover, native port"></canvas><canvas id="lola" aria-label="Lola Retro CRT"></canvas><div class="overlay" id="overlay" hidden><button id="start">Enable sound</button><small id="message" style="margin-top:8px;color:#d4d8e6">50 Hz PAL · original assets</small></div></div><div class="controls"><button id="pause" disabled>Pause</button><button id="restart" disabled>Restart</button><button id="mute" disabled>Audio: ON</button><button id="crt">CRT: 1084S Flat</button><button id="full">Fullscreen</button><span id="status" class="status">Waiting for JavaScript</span></div><p class="foot">Native JavaScript / Canvas reconstruction · Original Scoopex graphics and music · Lola Retro CRT. Timing and raster accuracy are provisional. If audio autoplay is blocked, select Enable sound to restart with synchronized music.</p><p id="startup-help" class="foot">If the demo does not start, open the downloaded HTML in Safari, Chrome or Firefox. Some file previews do not execute JavaScript.</p></main>
+#stage:fullscreen > #screen,#stage:fullscreen > #lola{width:min(100vw,123.076923077vh);height:min(100vh,81.250000000vw)} </style></head><body><main class="wrap"><div class="head"><h1>MENTAL HANGOVER</h1><small>Scoopex · Amiga · 1990</small></div><div id="stage" class="stage"><canvas id="screen" width="352" height="286" aria-label="Mental Hangover, native port"></canvas><canvas id="lola" aria-label="Lola Retro CRT"></canvas><div class="overlay" id="overlay" hidden><button id="start" type="button">Enable audio</button><small id="message" style="margin-top:8px;color:#d4d8e6">50 Hz PAL · original assets</small></div></div><div class="controls"><button id="pause" disabled>Pause</button><button id="restart" disabled>Restart</button><button id="mute" disabled>Audio: ON</button><button id="crt">CRT: 1084S Flat</button><button id="full">Fullscreen</button><span id="status" class="status">Waiting for JavaScript</span></div><p class="foot">Native JavaScript / Canvas reconstruction · Original Scoopex graphics and music · Lola Retro CRT. Timing and raster accuracy are provisional. If audio autoplay is blocked, select Enable audio to start the demo with synchronized music.</p><p id="startup-help" class="foot">If the demo does not start, open the downloaded HTML in Safari, Chrome or Firefox. Some file previews do not execute JavaScript.</p></main>
 <script>(function(){
 var status=document.getElementById('status'),help=document.getElementById('startup-help');
 status.textContent='Initializing graphics…';
@@ -1123,41 +1123,43 @@ class MODMusic {
 
 const canvas=document.getElementById('screen'),ctx=canvas.getContext('2d',{alpha:false}),img=ctx.createImageData(W,H),view=new Uint32Array(img.data.buffer),status=document.getElementById('status'),pause=document.getElementById('pause'),restart=document.getElementById('restart'),mute=document.getElementById('mute');
 const durationProbe=new MODMusic(DATA.music,DATA.periods),scene=new MentalScene(DATA,durationProbe.songTicks);
-let music=null,paused=false,muted=false,starting=false,started=false,silentStart=0,silentPaused=0,raf=0;
+const overlay=document.getElementById('overlay'),startButton=document.getElementById('start'),message=document.getElementById('message');
+let music=null,paused=false,muted=false,starting=false,started=false,raf=0;
 function draw(){scene.render(view);ctx.putImageData(img,0,0);if(window.refreshLola)window.refreshLola();status.textContent=scene.ended?'End of demo':`${scene.name} · ${(scene.tick/50).toFixed(1)} s`;}
-// Start the visual timeline even if Web Audio is unavailable or suspended.
+// Do not advance the PAL timeline until Web Audio is actually running.
 function closeSoon(player){if(player)try{Promise.resolve(player.close()).catch(()=>{});}catch(_){} }
 async function startDemo(){
  if(starting)return;
- starting=true;started=true;paused=false;muted=false;
+ starting=true;started=false;paused=false;muted=false;
  let old=music;music=null;closeSoon(old);
- scene.reset();silentStart=performance.now();
- pause.textContent='Pause';pause.disabled=restart.disabled=mute.disabled=false;
- mute.textContent='Connecting audio…';
+ scene.reset();
+ pause.textContent='Pause';pause.disabled=restart.disabled=mute.disabled=true;
+ mute.textContent='Connecting audio…';startButton.disabled=true;
  document.getElementById('startup-help').hidden=true;
- draw();
- // The silent timeline is live while the audio permission request is pending.
+ draw();status.textContent='Connecting audio…';
  let candidate=null;
  try{
    candidate=new MODMusic(DATA.music,DATA.periods);
+   // start() invokes AudioContext.resume() synchronously within a click, if any.
    await candidate.start(PRE_AUDIO);
-   music=candidate;scene.reset();
-   if(paused)await music.pause();
-   mute.textContent='Audio: ON';
+   music=candidate;started=true;overlay.hidden=true;
+   pause.disabled=restart.disabled=mute.disabled=false;
+   mute.textContent='Audio: ON';draw();
  }catch(e){
    console.warn('Audio:',e);closeSoon(candidate);music=null;
-   mute.textContent='Enable sound';
- }finally{starting=false;draw();}
+   overlay.hidden=false;mute.textContent='Audio: ON';
+   message.textContent='50 Hz PAL · original assets';
+   status.textContent='Waiting for audio';
+ }finally{starting=false;startButton.disabled=false;}
 }
-function frame(now){if(started&&!paused&&!scene.ended){const target=Math.floor((music?music.seconds:(now-silentStart)/1000)*50)+1;let count=0;while(scene.tick<target&&count++<100&&!scene.ended)scene.step();if(count)draw();if(scene.ended)pause.disabled=true;}raf=requestAnimationFrame(frame)}
-async function toggle(){if(!started||starting||scene.ended)return;if(!paused){paused=true;if(music)await music.pause();else silentPaused=performance.now();pause.textContent='Resume'}else{if(music)await music.resume();else silentStart+=performance.now()-silentPaused;paused=false;pause.textContent='Pause'}}
-function enableSound(){if(!music&&!starting)startDemo()}
-canvas.addEventListener('click',enableSound);document.getElementById('lola').addEventListener('click',enableSound);pause.onclick=toggle;restart.onclick=startDemo;mute.onclick=()=>{if(!music){startDemo();return;}muted=!muted;music.mute(muted);mute.textContent=muted?'Audio: OFF':'Audio: ON'};document.getElementById('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.getElementById('stage').requestFullscreen?.()};window.addEventListener('keydown',e=>{if(e.code==='Space'&&started&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}});
+function frame(now){if(started&&music&&!paused&&!scene.ended){const target=Math.floor(music.seconds*50)+1;let count=0;while(scene.tick<target&&count++<100&&!scene.ended)scene.step();if(count)draw();if(scene.ended)pause.disabled=true;}raf=requestAnimationFrame(frame)}
+async function toggle(){if(!started||starting||!music||scene.ended)return;if(!paused){paused=true;await music.pause();pause.textContent='Resume'}else{await music.resume();paused=false;pause.textContent='Pause'}}
+startButton.onclick=startDemo;pause.onclick=toggle;restart.onclick=startDemo;mute.onclick=()=>{if(!music||starting)return;muted=!muted;music.mute(muted);mute.textContent=muted?'Audio: OFF':'Audio: ON'};document.getElementById('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.getElementById('stage').requestFullscreen?.()};window.addEventListener('keydown',e=>{if(e.code==='Space'&&started&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}});
 window.mentalDebug={scene,draw,startDemo,get music(){return music},PRE_AUDIO,songTicks:durationProbe.songTicks};
 // Start after CRT controls have initialized.
 raf=requestAnimationFrame(frame);
 
-// Graphics start independently of the optional CRT post-processor.
+// Probe autoplay before starting the visual timeline.
 startDemo().catch(e=>{console.error(e);document.getElementById('status').textContent='Startup error: '+e.message;document.getElementById('startup-help').hidden=false;});
 (()=>{
  let mode=1,render=null,ready=false;
