@@ -1,6 +1,6 @@
 # Mental Hangover — Scoopex (1990)
 
-[**Run the demo in your browser**](https://chriz74x.github.io/mental-hangover-amiga/)
+[**Run the demo in your browser**](https://chriz74x.github.io/mental-hangover-amiga/index.html)
 
 A native JavaScript/Canvas recreation of the classic Amiga demo, using the original graphics and MOD soundtrack. No emulator or video playback. Includes the Lola Retro 1084S CRT shader.
 
